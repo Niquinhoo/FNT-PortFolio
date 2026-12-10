@@ -19,6 +19,21 @@ export const featuredProjects = [
     ],
     liveUrl: "https://www.citax.com.ar/"
   },  {
+    id: 14,
+    title: "Focos de incendio | NASA Space Apps 2026",
+    description: "Plataforma desarrollada con el equipo Citax+ para el NASA Space Apps Challenge 2026. Armoniza los focos de calor de MODIS y VIIRS de NASA FIRMS en una serie comparable desde el año 2000 y estima la probabilidad de fuego en Argentina para los próximos 30 días.",
+    problemSolved: "Unifica sensores y satélites distintos en un único calendario de quema para detectar años fuera de lo normal y anticipar zonas de riesgo. Fue nominado global del NASA Space Apps Challenge 2026.",
+    tags: ["Global Nominee | NASA Space Apps 2026", "NASA FIRMS", "MODIS y VIIRS", "Armonización de datos", "Predicción de riesgo", "Visualización geoespacial"],
+    desktopImg: "projects/spaceapps-2026-1.jpg",
+    mobileImg: "projects/spaceapps-2026-1.jpg",
+    gallery: [
+      "projects/spaceapps-2026-1.jpg",
+      "projects/spaceapps-2026-2.jpg",
+      "projects/spaceapps-2026-3.jpg"
+    ],
+    liveUrl: "https://nasaspaceappscitax.app/"
+  },
+  {
     id: 2,
     title: "Courtix",
     description: "Ecosistema digital para la gestión integral de establecimientos deportivos que automatiza reservas y pagos, optimizando la operación y el rendimiento comercial.",
