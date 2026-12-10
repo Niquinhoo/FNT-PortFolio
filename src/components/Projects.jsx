@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { featuredProjects, sideProjects } from '../data/projectsData';
-import { Calendar, ShoppingCart, CloudRain, Rocket, Banknote, Dices, UserSearch } from 'lucide-react';
+import { Calendar, ShoppingCart, CloudRain, Rocket, Banknote, Dices, UserSearch, Flame } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import Folder from './Folder';
 import ProjectPreview from './ProjectPreview';
@@ -28,6 +28,9 @@ const ProjectIcon = ({ title }) => {
   }
   if (title.includes('Calma')) {
     return <ShoppingCart className={`${iconClass} transition-all duration-700 -translate-x-10 opacity-0 group-hover:translate-x-0 group-hover:opacity-100`} />;
+  }
+  if (title.includes('Focos de incendio')) {
+    return <Flame className={`${iconClass} transition-colors duration-300 group-hover:fill-secondary/20`} />;
   }
   if (title.includes('WillItRain')) {
     return <CloudRain className={`${iconClass} transition-colors duration-300 group-hover:text-blue-400 group-hover:fill-blue-400/20`} />;

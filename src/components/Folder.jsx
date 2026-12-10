@@ -6,7 +6,8 @@ import './Folder.css';
 
 const TAU = Math.PI * 2;
 const STEP = 1 / 240;
-const MAX_ITEMS = 6;
+// shortcut: scatter layers (41 + count) must stay below LAYERS.out (50), so 8 is the most; raise LAYERS to allow more.
+const MAX_ITEMS = 8;
 const DEFAULT_ITEMS = [{ title: 'Brand guidelines' }, { title: 'Launch plan' }, { title: 'Moodboard' }];
 
 const PILE_TURN = [0.5, -1.1, 1.5, -0.7, 1.2, -1.6];
@@ -708,7 +709,7 @@ const placeBook = (rank, count, phase, layout, g) => {
     const fit = count > 4 ? 0.58 : count > 3 ? 0.64 : 0.72;
     const span = count === 2 ? g.w : Math.min(g.w * 1.3, g.w * 0.6 * (count - 1));
     const x = count > 1 ? span / 2 - (rank * span) / (count - 1) : g.w * 0.5;
-    return { x: g.w / 2 + x, y: pileY + SPREAD_DROP[rank] * g.h, z: 0, r: SPREAD_TURN[rank], ry: 0, s: fit };
+    return { x: g.w / 2 + x, y: pileY + SPREAD_DROP[rank % SPREAD_DROP.length] * g.h, z: 0, r: SPREAD_TURN[rank % SPREAD_TURN.length], ry: 0, s: fit };
   }
   const offsets = phase === 'rest' ? BOOK_REST : BOOK_PEEK;
   const offset = offsets[rank] ?? { x: 0.06, y: 0, r: PILE_TURN[rank] ?? 0 };
@@ -746,7 +747,7 @@ const placeScatter = (rank, count, g, box) => {
     x: box.left + width / 2 + (rank - row * cols - (inRow - 1) / 2) * cellW + nudge(rank + 2) * (cellW - g.docW * s) * 0.3,
     y: box.top + (row + 0.5) * cellH + nudge(rank) * (cellH - g.docH * s) * 0.3,
     z: 0,
-    r: SPREAD_TURN[rank] * 0.6,
+    r: SPREAD_TURN[rank % SPREAD_TURN.length] * 0.6,
     ry: 0,
     s
   };
@@ -777,9 +778,9 @@ const placeFlap = (rank, count, phase, layout, g, pointer, box) => {
     const tidy = layout === 'row';
     return {
       x: g.w / 2 + (rank - mid) * step,
-      y: lift + (tidy ? 0 : SPREAD_DROP[rank] * g.h * 0.7),
+      y: lift + (tidy ? 0 : SPREAD_DROP[rank % SPREAD_DROP.length] * g.h * 0.7),
       z: 0,
-      r: tidy ? 0 : SPREAD_TURN[rank] * 0.55,
+      r: tidy ? 0 : SPREAD_TURN[rank % SPREAD_TURN.length] * 0.55,
       ry: 0,
       s: fit
     };

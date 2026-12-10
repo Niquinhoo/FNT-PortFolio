@@ -1,10 +1,10 @@
 # Portfolio de Facundo Nicolás Triberti
 
-Portfolio personal construido con React y Vite. Incluye siete proyectos principales y tres proyectos de juegos y herramientas, con fichas de detalle y vistas para escritorio y móvil.
+Portfolio personal construido con React y Vite. Incluye ocho proyectos principales y tres proyectos de juegos y herramientas, con fichas de detalle y vistas para escritorio y móvil.
 
 ## Proyectos
 
-Citax es el proyecto insignia: ocupa el centro de la animación de escritorio y encabeza la línea de tiempo móvil. Lo acompañan Courtix, CalmaVM, EnergyCell, Osadía, WillItRain y LaunchUI.
+Citax es el proyecto insignia: ocupa el centro de la animación de escritorio y encabeza la línea de tiempo móvil. Lo acompañan Focos de incendio, nominado global del NASA Space Apps Challenge 2026, Courtix, CalmaVM, EnergyCell, Osadía, WillItRain y LaunchUI.
 
 EnergyCell y Osadía incluyen dos capturas reales de sus sitios públicos y un enlace para visitarlos. EnergyCell muestra el inicio y el seguimiento de reparaciones; Osadía, el inicio y el sistema de trabajo.
 
